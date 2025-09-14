@@ -1,0 +1,142 @@
+📌 Estrutura do Sistema de Gestão de Bebidas
+1. Módulo de Cadastro
+
+Produtos
+
+Nome da bebida
+
+Tipo (cerveja, vinho, refrigerante, destilado, etc.)
+
+Marca / Fornecedor
+
+Volume (ml, litros, caixa)
+
+Código de barras / SKU
+
+Validade e lote
+
+Clientes
+
+Pessoa física/jurídica
+
+Dados fiscais (CNPJ, inscrição estadual)
+
+País de destino (para exportação)
+
+Condições comerciais (prazo, limite de crédito)
+
+Fornecedores
+
+Dados fiscais
+
+Produtos fornecidos
+
+Condições de pagamento
+
+2. Módulo de Estoque
+
+Controle em tempo real por entrada/saída.
+
+Movimentações:
+
+Entrada (compra, produção, devolução)
+
+Saída (venda, transferência, baixa por avaria)
+
+Alertas de estoque mínimo.
+
+Rastreamento por lote e validade.
+
+Relatórios: inventário, perdas, giro de estoque.
+
+3. Módulo de Precificação
+
+Custo de compra/produção.
+
+Margem definida por produto, categoria ou cliente.
+
+Inclusão de impostos (ICMS, IPI, ISS, impostos de exportação).
+
+Política de preços por canal:
+
+Atacado, varejo, exportação.
+
+Histórico de alterações de preços.
+
+4. Módulo de Logística
+
+Controle de transporte:
+
+Frota própria ou transportadora.
+
+Rastreamento de entrega.
+
+Geração de roteiros de entrega (otimização de rotas).
+
+Custos logísticos vinculados ao pedido.
+
+Exportação:
+
+Documentos aduaneiros (DU-E, invoice, packing list).
+
+Regras de Incoterms.
+
+Controle de containers/paletes.
+
+5. Módulo de Emissão de Pedidos (Exportação e Nacional)
+
+Criação de pedido:
+
+Cliente, produtos, quantidades, preços.
+
+Emissão de:
+
+Pedido de venda.
+
+Nota fiscal eletrônica (NFe) e Nota de Exportação.
+
+Fatura proforma (para exportação).
+
+Integração com sistemas fiscais.
+
+Controle de status: pendente, faturado, embarcado, entregue.
+
+6. Módulo de PDV (Ponto de Venda)
+
+Interface rápida para vendas no balcão.
+
+Integração com leitor de código de barras.
+
+Aceite de múltiplas formas de pagamento (cartão, Pix, dinheiro).
+
+Impressão de cupom fiscal.
+
+Integração com estoque (baixa automática).
+
+Dashboard com relatórios de vendas em tempo real.
+
+7. Relatórios e BI
+
+Vendas por período, produto, cliente ou região.
+
+Rentabilidade por bebida.
+
+Giro de estoque e margem de contribuição.
+
+Exportações por destino.
+
+Indicadores logísticos (custo por km, prazo médio de entrega).
+
+8. Tecnologia (sugestão de stack)
+
+Backend: Node.js ou Python (Django/FastAPI).
+
+Banco de Dados: PostgreSQL (com JSON para dados fiscais).
+
+Frontend: React + Tailwind (para dashboard e PDV).
+
+Mobile (logística/PDV): React Native ou Flutter.
+
+Integrações: SEFAZ (NFe), Correios/transportadoras, APIs de pagamento.
+
+Infraestrutura: Hospedagem em Supabase ou AWS.
